@@ -54,3 +54,7 @@ node tests/play.test.js
 ## How it is made
 
 Plain JavaScript, with [three.js](https://threejs.org) drawing the 3D market. The game is in `game/` and the tests are in `tests/`. Every push to `main` updates the live game.
+
+## License
+
+[MIT](LICENSE)
