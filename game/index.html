@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Vastra Tycoon</title>
+<meta name="claude:search" content="A story and business simulation game set in the textile markets of Surat, India. You create a character, pick retailer, wholesaler or manufacturer, walk a 3D bazaar and run twelve departments month by month. It follows Indian GST and income tax rules for 2026-27. Like a tycoon or management game with chapters and choices.">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@500;600;700;800&family=Hind:wght@400;500;600&display=swap">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<canvas id="scene" aria-label="Your bazaar street in Surat. Tap a stall to open a department."></canvas>
+<header id="hud" hidden>
+  <button id="meBtn" type="button" aria-label="About you"><span id="mePic"></span><span class="who"><b id="bizName"></b><small id="rank"></small></span></button>
+  <div class="stat"><small>Cash</small><b id="cash"></b></div>
+  <div class="stat"><small id="dateSub"></small><b id="date"></b></div>
+  <div class="stat wide"><small id="tgtSub"></small><div class="bar"><i id="tgt"></i></div></div>
+  <span class="tools"><button id="helpBtn" type="button" class="ic" aria-label="Help"><svg viewBox="0 0 24 24"><path d="M9 9a3 3 0 1 1 4.2 2.8c-.8.4-1.2 1-1.2 1.9v.6M12 17.6v.1"/></svg></button><button id="menuBtn" type="button" class="ic" aria-label="Menu"><svg viewBox="0 0 24 24"><path d="M5 7h14M5 12h14M5 17h14"/></svg></button></span>
+</header>
+<button id="ticker" type="button" aria-label="Fabric trends. Open the Trends desk." hidden><span id="tickerIn"></span></button>
+<section id="story" aria-label="Current chapter" hidden></section>
+<button id="nearBtn" type="button" hidden></button>
+<aside id="panel" aria-label="Department" hidden><div class="cover"><div class="ptop"><h2 id="panelTitle"></h2><button id="panelClose" type="button" class="ic" aria-label="Close"><svg viewBox="0 0 24 24"><path d="M6 6l12 12M18 6L6 18"/></svg></button></div><nav id="tabs" aria-label="Departments in this group"></nav></div><div id="panelBody"></div></aside>
+<nav id="dock" aria-label="Departments" hidden></nav>
+<div id="talk" role="dialog" aria-modal="true" aria-label="Conversation" hidden></div>
+<div id="modal" hidden><div id="modalCard" role="dialog" aria-modal="true" tabindex="-1"></div></div>
+<div id="toast" role="status" aria-live="polite"></div>
+<script src="https://cdn.jsdelivr.net/npm/three@0.160.0/build/three.min.js"></script>
+<script src="tax.js"></script>
+<script src="logic.js"></script>
+<script src="story.js"></script>
+<script src="world.js"></script>
+<script src="panels.js"></script>
+<script src="ui.js"></script>
+</body>
+</html>
