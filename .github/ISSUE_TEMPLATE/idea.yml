@@ -1,0 +1,30 @@
+name: Game idea
+description: Suggest a fabric, city, event, chapter or feature
+labels: ["idea"]
+body:
+  - type: dropdown
+    id: kind
+    attributes:
+      label: What kind of idea?
+      options:
+        - New fabric
+        - New city
+        - Market event
+        - Story chapter or scene
+        - Game feature
+        - Something else
+    validations:
+      required: true
+  - type: textarea
+    id: idea
+    attributes:
+      label: Your idea
+      description: What should a player see or do? Real details from the textile trade are very welcome.
+    validations:
+      required: true
+  - type: checkboxes
+    id: help
+    attributes:
+      label: Want to build it?
+      options:
+        - label: I'd like to work on this myself

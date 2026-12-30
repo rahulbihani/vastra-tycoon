@@ -1,0 +1,26 @@
+name: Translation
+description: Offer to translate the game into a language
+labels: ["translation"]
+body:
+  - type: input
+    id: language
+    attributes:
+      label: Language
+      placeholder: Gujarati
+    validations:
+      required: true
+  - type: dropdown
+    id: role
+    attributes:
+      label: How would you like to help?
+      options:
+        - I can translate
+        - I can review someone else's translation
+        - I'd like to play in this language
+    validations:
+      required: true
+  - type: textarea
+    id: notes
+    attributes:
+      label: Anything else?
+      description: Words that need care, regional terms for fabrics or trade, and so on.

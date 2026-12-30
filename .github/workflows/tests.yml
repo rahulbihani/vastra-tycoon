@@ -1,0 +1,20 @@
+name: Tests
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+      # Node.js comes preinstalled on GitHub's Ubuntu runners, and the tests need no packages.
+      - run: node --version
+      - run: node tests/tax.test.js
+      - run: node tests/taxgame.test.js
+      - run: node tests/play.test.js

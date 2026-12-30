@@ -1,0 +1,33 @@
+name: Bug report
+description: Something in the game is broken or wrong
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: Thanks for reporting. A save code makes bugs much faster to fix.
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened?
+      description: What did you see, and what did you expect to see?
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: How can we see it too?
+      placeholder: |
+        1. Start as a wholesaler
+        2. Open Procurement in month 3
+        3. ...
+  - type: input
+    id: device
+    attributes:
+      label: Device and browser
+      placeholder: Android phone, Chrome 131
+  - type: textarea
+    id: save
+    attributes:
+      label: Save code (optional)
+      description: Menu, then copy save code.
+      render: text
